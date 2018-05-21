@@ -99,6 +99,7 @@ There's several resources for suggested spending plans both from `help newbie-aa
 * Selling aard items on rauction or market
 * Selling aard items back to questor (not all items can be sold back)
 * Selling epic items to other players via QP transfer
+* From daily blessings
 
 In terms of speed, the best way to obtain quest points is currently to complete as many campaigns as you can while leveling up. Particular through the early levels 1-125ish. Later areas can be frustrating to do campaigns in and slow the process down. At first campaigns will be slow, but as you map and explore the areas they become much quicker. Some people even link to turn of XP via `noexp` in order to make sure they get as many campaigns in as they can.
 
@@ -208,6 +209,20 @@ Then when you remorted for the first time you started spending trains and you st
 I don't recommend Vaults or Manors to newer players. I don't feel the cost for either is worth the benefit. 
 
 Regarding the user of `tpenchant` on weapons. First and foremost if you're planning on tpenchanting a weapon do NOT toggle flags/resonate/illuminate/solidify until AFTER finishing using tpenchant. In terms of when to do this? Most common advice I've seen is to not bother with it outside tier purchased weapons and even then maybe not until 291 (116 TP per weapon). If it is done before that do it on weapons you know you'll be wielding in offhand at later levels.
+
+### Obtaining Trivia Points
+
+* Random mobs in the world will give Trivia Points when killed. No way to identify or track, it's just random. Personally gotten about 0.02% trivia mob rate.
+* Quests can give 1 TP as a bonus about 1% of the time
+* Campaigns can give 1 TP as reward at a slightly higher percentage than Quests, maybe ~3-4% (daily blessing impacts)
+* Global Quests can give 1 TP as a reward ~15% of the time
+* Buy Trivia Tokens from other players, usually about 4.5Mill - 5Mill each (as of May 2018)
+* Trivia games run infrequently by Imms and other players
+* From daily blessings via tokens and also via "Your next campaign will award a bonus Trivia Point"
+
+One good suggestion is even if you don't plan to do campaigns every level, to at least request a campaign, see if it has a Trivia Point as a reward. If it does do it, if it doesn't `cp quit` until next level.
+
+For me personally, I have been given 36 Trivia points over 3514 quest completions. Earned 162 Trivia points over 1944 campaigns (that's 8% but I said 3-4% above because of daily blessing). Earned 26 Trivia points from 113,328 mob kills. Earned 61 Trivia Points from Global quests wins.
 
 ## Other resources
 
