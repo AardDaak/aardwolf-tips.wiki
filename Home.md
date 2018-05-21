@@ -181,9 +181,9 @@ To me, if I can't consistently get power ups every 100-120 seconds, 40-60 second
 
 Some powerup suggestions I've seen:
 
-* Powerup a few times (~50-100) per remort until tier 9 -- this means you have maybe 150 trains from leveling + 200 superhero loud + 250-500 trains from powers ups = 600-850 trains per remort * 7 * 9 = 53,500 trains by tier9 which is enough for max stats + 30k hp + a few instincts
+* Powerup a few times (~50-100) per remort until tier 9 -- this means you have maybe 150 trains from leveling + 200 superhero loud + 250-500 trains from powers ups = 600-850 trains per remort * 7 * 9 = 37,800 - 53,500 trains by tier9 which is enough for max stats + 30k hp + a few instincts
 * Pick a few tiers to do a lot of pups at, maybe tier 3 and tier 6
-* Avoid powering up until tier 9, just use trains gained from the leveling process at superhero each time, same as first point, but you have about 22,050 trains which would not be enough to max stats and hp.
+* Wait to power up until tier 9, just use trains gained from the leveling process at superhero each time, same as first point, but you have about 22,050 trains which would not be enough to max stats and 30k hp.
 
 Another factor is sitting at Superhero is that it's a good time to explore areas. This helps you fill out your map and maybe do goals `help goals` quickly. Many goals do not have level limits. In general, for newer players Level 201 is a hard place to sit and do quests. A lot of the areas can be challenging which means quest failures or lots of frustration. Campaigns can be taken every 2 hours, but again they send you to some challenging areas. If you want to sit and learn the SH areas, having all 7 classes is recommended.
 
@@ -227,7 +227,7 @@ Regarding the user of `tpenchant` on weapons. First and foremost if you're plann
 
 One good suggestion is even if you don't plan to do campaigns every level, to at least request a campaign, see if it has a Trivia Point as a reward. If it does do it, if it doesn't `cp quit` until next level.
 
-For me personally, I have been given 36 Trivia points over 3514 quest completions. Earned 162 Trivia points over 1944 campaigns (that's 8% but I said 3-4% above because of daily blessing). Earned 26 Trivia points from 113,328 mob kills. Earned 61 Trivia Points from Global quests wins.
+I cam to the conclusion on the percentages looking at my personal stats from T0R4 to T5R3. I have been given 36 Trivia points over 3514 quest completions. Earned 162 Trivia points over 1944 campaigns (that's 8% but I said 3-4% above because of daily blessing). Earned 26 Trivia points from 113,328 mob kills. Earned 61 Trivia Points from Global quests wins.
 
 ## Other resources
 
