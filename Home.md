@@ -126,7 +126,7 @@ You can get several types of trains through your character's lifetime, each one 
 * Practice Converted trains: Trains gained via the in-game command `train convert` / `train convertall`. These trains can only be used for stats, they may not be used for instincts. These trains are also lost when you Superhero.
 * Instinct-available trains: Trains gained since your last rebuild. Basically Normal trains minus Converted trains. These show on the `trains` command.
 * Instinct deposited train: If you purchase a donation and your level is under 200 you will get instinct deposit trains. Also you could use the command "instinct deposit X" to save trains at any time. To my knowledge, this command is no longer necessary because of the way Superhero stats are saved and restored.
-* Rebuild trains, when you do a rebuild you are given any trains you used and any practices back with a "tax" unless you just reached Level 200 (Hero) in which case you get a free rebuild. These may not be used on instincts. They can only be used for stats. Typically you should not be rebuilding outside level 201.
+* Rebuild trains, when you do a rebuild you are given any trains you used and any practices back with a "tax" unless you just reached Level 200 (Hero) in which case you get a free rebuild. These may not be used on instincts. They can only be re-used for stats. Typically you should not be rebuilding outside level 201. When you rebuild you only get back trains spent on str/int/wis/dex/con/luck, not any spent on hp/mana/moves.
 
 Use the `trains` command to get a report of your total trains and instinct-available trains.
 
