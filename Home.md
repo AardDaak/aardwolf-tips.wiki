@@ -100,6 +100,7 @@ There's several resources for suggested spending plans both from `help newbie-aa
 * Selling aard items back to questor (not all items can be sold back)
 * Selling epic items to other players via QP transfer
 * From daily blessings
+* From donations to the game, 100 QP per $1.00 donated
 
 In terms of speed, the best way to obtain quest points is currently to complete as many campaigns as you can while leveling up. Particular through the early levels 1-125ish. Later areas can be frustrating to do campaigns in and slow the process down. At first campaigns will be slow, but as you map and explore the areas they become much quicker. Some people even link to turn of XP via `noexp` in order to make sure they get as many campaigns in as they can.
 
@@ -219,6 +220,7 @@ Regarding the user of `tpenchant` on weapons. First and foremost if you're plann
 * Buy Trivia Tokens from other players, usually about 4.5Mill - 5Mill each (as of May 2018)
 * Trivia games run infrequently by Imms and other players
 * From daily blessings via tokens and also via "Your next campaign will award a bonus Trivia Point"
+* From donations to the game, 1 TP per $1.00 donated
 
 One good suggestion is even if you don't plan to do campaigns every level, to at least request a campaign, see if it has a Trivia Point as a reward. If it does do it, if it doesn't `cp quit` until next level.
 
