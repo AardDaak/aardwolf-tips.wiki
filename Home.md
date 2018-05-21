@@ -10,8 +10,8 @@ DISCLAIMER: First and foremost, this is your character, do whatever you want. Se
 * Buying wishes `help wishes`
 * Buying Mastery points `help mastery`
 * Buying Potential `help potential`
-* Add a stat to an item (500 QP) -- better spent elsewhere
-* Lower the level of an item (500 QP) -- better spent elsewhere
+* Add a stat to an item [500 QP] -- better spent elsewhere
+* Lower the level of an item [500 QP] -- better spent elsewhere
 
 ### Aardwolf gear
 
