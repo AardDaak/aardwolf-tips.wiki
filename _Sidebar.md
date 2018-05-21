@@ -14,4 +14,5 @@
 - [Trivia Points](https://github.com/AardDaak/aardwolf-tips/wiki#trivia-points)
     - [Uses](https://github.com/AardDaak/aardwolf-tips/wiki#uses-for-trivia-points)
     - [First purchases](https://github.com/AardDaak/aardwolf-tips/wiki#suggested-first-purchases)
+    - [Obtaining](https://github.com/AardDaak/aardwolf-tips/wiki#obtaining-trivia-points)
 - [Resources](https://github.com/AardDaak/aardwolf-tips/wiki#other-resources)
