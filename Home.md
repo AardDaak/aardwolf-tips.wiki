@@ -1,6 +1,6 @@
 # Tips for QPs, Trains and TPs
 
-DISCLAIMER: First and foremost, this is your character, do whatever you want. These are just suggestions and a compilation of conversations I've seen over the last several months on the q/a channel. If anyone has suggestions or any feedback please share.
+DISCLAIMER: First and foremost, this is your character, do whatever you want. Secondly there are no "best" method for doing things. Your goals might differ from other people. These are just suggestions and a compilation of conversations I've seen over the last several months on the q/a channel. If anyone has suggestions or any feedback please share.
 
 ## Quest Points
 
@@ -13,6 +13,10 @@ DISCLAIMER: First and foremost, this is your character, do whatever you want. Th
 * Add a stat to an item (500 QP)
 * Lower the level of an item (500 QP)
 * Buying Epic gear/Trivia Points/Gold from other players
+
+### Aardwolf gear
+
+There's several resources for suggested spending plans both from `help newbie-aard` and from various [guides](https://github.com/AardDaak/aardwolf-tips/wiki#other-resources) on clan sites.
 
 ### Wishes 
 
@@ -66,7 +70,7 @@ Here is a popularity wish list taken in May 2018 via `gamestat 8` (Note: popular
 
 ### Mastery
 
-From what I've seen discussed on q/a channel. You want to aim for 100 Mastery in the damage type of your primary attack skill that you use at Superhero. Suggestions for each class are listed below:
+From what I've seen discussed on q/a channel. You want to eventually aim for 100 Mastery in the damage type of your primary attack skill that you use at Superhero. Suggestions for each class are listed below:
 
 * Mage: Sorcerer - Lightning (Spear of Odin), others Fire (Immolate)
 * Warrior: Bash (Hammering blow)
@@ -84,11 +88,11 @@ As to when to get into Mastery, you want to have your Aardwolf gear filled out a
 * 10% for for 38 mastery (17,860 QP / 251.75Mill gold)
 * 20% for 104 mastery (117,520 QP / 1.546Bill gold)
 
-The 5% and 10% aren't unreasonable starting out and technically amount to leveling faster because you kill quicker.
+The 5% and 10% aren't unreasonable starting out and technically amount to leveling faster because you kill quicker. You get 1 free rebuild on Mastery over the lifetime of your character. After that re-mastery costs on `mastery check` apply.
 
-### Aardwolf gear
+## Potential
 
-There's several resources for suggested spending plans both from `help newbie-aard` and from various [guides](https://github.com/AardDaak/aardwolf-tips/wiki#other-resources) on clan sites.
+I don't see much talk on potential on q/a and haven't gotten any myself yet as of tier5 -- except those gained from daily blessing. This leads me to assume that potential is something to worry about almost last and certain not until you're tier9 perhaps and pup'ing perhaps. Potential doesn't help at all during the leveling process as far I can see.
 
 ### Obtaining Quest Points
 
@@ -102,7 +106,7 @@ There's several resources for suggested spending plans both from `help newbie-aa
 * From daily blessings
 * From donations to the game, 100 QP per $1.00 donated
 
-In terms of speed, the best way to obtain quest points is currently to complete as many campaigns as you can while leveling up. Particular through the early levels 1-125ish. Later areas can be frustrating to do campaigns in and slow the process down. At first campaigns will be slow, but as you map and explore the areas they become much quicker. Some people even link to turn of XP via `noexp` in order to make sure they get as many campaigns in as they can.
+In terms of speed, the most agreed upon way to obtain quest points is currently to complete as many campaigns as you can while leveling up. Particular through the early levels 1-125ish. Later areas can be frustrating to do campaigns in and slow the process down. At first campaigns will be slow, but as you map and explore the areas they become much quicker. Some people even like to turn off XP gain via `noexp` in order to make sure they get as many campaigns in as they can.
 
 ## Trains
 
@@ -116,26 +120,26 @@ In terms of speed, the best way to obtain quest points is currently to complete 
 
 You can get several types of trains through your character's lifetime, each one has different uses.
 
-* Normal trains: Gained whenever you level up from levels 2-200 or whenever you powerup while at Superhero. These may be used on raising stats or to purchase instincts.
-* Practice Converted trains: Trains gained via the in-game command "train convert|convertall". These trains can only be used for stats, they may not be used for instincts. These trains are also lost when you Superhero.
-* Instinct-available trains: Trains gained since your last rebuild. Basically a combination of Leveling trains and Powerup trains minus any unused Practice Converted trains
-* Instinct deposited train: If you purchase a donation and your level is under 200. Also you could use the command "instinct deposit X" to save these. This command is no longer necessary because of the way Superhero stats are saved and restored.
-* Rebuild trains, when you do a rebuild you are given any trains you used and any practices back with a "tax" unless you just reached Level 200 (Hero) in which case you get a free rebuild. These may not be used on instincts. They can only be used for starts.
+* Normal trains: Gained whenever you level up from levels 2-200 or whenever you powerup while at Hero/Superhero. These may be used on raising stats or to purchase instincts.
+* Practice Converted trains: Trains gained via the in-game command `train convert` / `train convertall`. These trains can only be used for stats, they may not be used for instincts. These trains are also lost when you Superhero.
+* Instinct-available trains: Trains gained since your last rebuild. Basically Normal trains minus Converted trains. These show on the `trains` command.
+* Instinct deposited train: If you purchase a donation and your level is under 200 you will get instinct deposit trains. Also you could use the command "instinct deposit X" to save trains at any time. To my knowledge, this command is no longer necessary because of the way Superhero stats are saved and restored.
+* Rebuild trains, when you do a rebuild you are given any trains you used and any practices back with a "tax" unless you just reached Level 200 (Hero) in which case you get a free rebuild. These may not be used on instincts. They can only be used for stats. Typically you should not be rebuilding outside level 201.
 
 Use the `trains` command to get a report of your total trains and instinct-available trains.
 
 ## Advice for using trains
 
 ### Levels 1-200
-During the leveling process from 1-200, it is advised to train all stats until they cost you more than 1 to train. Training cost is shown on the "train" command (Your cost) column. From there you generally want to train your primary classes primary stats up to either 171 or 131. For example on a Warrior, you may want to do 171 str and 131 dex/luck. Special note: Getting your Combined Wisdom stat to 100 (by combined we mean character stat + equipment + spellups) to at least 100. At this break point you get at minimum 10 practices per level which can be converted into 1 extra train per level. Never spend trains during the leveling process on hp/mana/moves, these are all lost when you reach Superhero, unless it's your first time to level 201 -- in which case still don't do it (explained below in Superhero stats section)
+During the leveling process from 1-200, it is advised to train all stats until they cost you more than 1 to train. Training cost is shown on the `train` command (Your cost) column. From there you generally want to train your primary classes primary stats up to either 171 or 131. For example on a Warrior, you may want to do 171 str and 131 dex/luck. Special note: Getting your Combined Wisdom stat to 100 (by combined we mean character stat + equipment + spellups) to at least 100. At this break point you get at minimum 10 practices per level which can be converted into 1 extra train per level. Never spend trains during the leveling process on hp/mana/moves, these are all lost when you reach Superhero, unless it's your first time to level 201 -- in which case still don't do it (explained below in Superhero stats section)
 
-How much you train is up to you of course. Generally speaking the more you train your primary stats the quicker you will level. Higher primary stats means more damage, translating to faster kills in most cases. However, some people like to train stats very low during the leveling process to save them for using on their Superhero stats (explained below in Superhero stats section)
+How much you train is up to you of course. Generally speaking the more you train your primary stats the quicker you will level. Higher primary stats means more damage, translating to faster kills in most cases. However, some people like to train stats very low during the leveling process to save them for using on their Superhero stats (explained below in Superhero stats section). I've seen this idea countered suggesting that the amount of trains you "save" in this fashion can be gained quicker by powering up at SH.
 
-For first characters going from 1-200 for the first time (referred to as T0R1 -- tier 0, remort 1) and sometimes T0R2 or even T0R3 there are some special circumstances to consider. Generally speaking if you are T0R1, it's recommended to only practice crucial skills and use all practices to convert to trains and use all available trains on stats.
+For first characters going from 1-200 for the first time (referred to as T0R1 -- tier 0, remort 1) and sometimes T0R2 or even T0R3 there are some special circumstances to consider. Generally speaking if you are T0R1, it's recommended to only practice crucial skills and use all practices to convert to trains and use all available trains on stats. This results in high first time superhero stats and more benefits from "saving trains" while leveling.
 
 ### Superhero stats
 
-When you superhero which means you go from level 200 to level 201 via the `superhero` command your previous stats you had before at level 201 will be restored. If this is your first time reaching 201 then your current stats become you first saved superhero stats. This restoration can be canceled, but unless the game suggests you do it, it's no advisable to use. Also any unused trains (that are non-practice converted) will be restored from your last Superhero and combined with your current intinct-available trains. You will also lose any unused practices.
+When you superhero which means you go from level 200 to level 201 via the `superhero` command your previous stats you had before at level 201 will be restored. If this is your first time reaching 201 then your current stats become you first saved superhero stats. You may view your saved stats while leveling via two commands: `train totals` and `stats saved`. This restoration can be canceled, but unless the game suggests you do it, it's no advisable to use. Also any unused trains from your previous superhero (that are non-practice converted) will be restored from your last Superhero and combined with your current instinct-available trains. You will also lose any unused practices.
 
 Once at superhero, the following order is what is typically advised:
 
@@ -143,25 +147,24 @@ Once at superhero, the following order is what is typically advised:
 2. Max out luck
 3. Get 15k hitpoints
 4. Max our other stats with weight towards wisdom (better protection from sanc, more healing from pots, less damage from spells) and con (take less damage in combat)
-5. Get to 30k (this is the minimum recommended to join many of the epics)
+5. Get to 30k hitpoints (this is the minimum recommended to join many of the epics)
 6. Time to start considering instincts
 
 Why not instincts sooner? There's two reason in my mind:
 
 * Gold: Instincts don't just cost trains, they cost gold and A LOT of it.
-* Powerup speed: Powering up is the quickest way to gain trains, you get 5 trains on average per 1000 exp. You can purchase a lot more points in stats than instincts and the "bang for your buck" is always stats, especially primary stats.
+* Powerup speed: Powering up is the quickest way to gain trains, you get 5 trains on average per 1000 exp. The benefit you get from buying stat points is generally much higher than from anything you could purchase with instincts. So better bang for your buck, especially on primary stats and luck.
 
 An exception could be that if you NEVER plan to stay at Superhero, spending trains on instincts might make sense, but again you have the whole Gold cost consideration.
 
 ### Using practices
 
-* Practice any dodge skills you have (skill dodge), spellups you plan to use, relevant primary class skills/spells, useful utility skills from non-primary class
+* Practice any dodge skills you have `skill dodge`, spellups `spells spellup` you plan to use, relevant primary class skills/spells `skills combat` `spells combat`, useful utility skills from non-primary class (heals, door, pet creation)
 * If this is the first time superhero'ing, you should probably convert all those practices to trains and use them on stats (usually primary stats).
-* If this is your 2nd or 3rd time around and the game is suggesting you use the "norestore" option, this means your current stats are more than your Superhero stats, in which case you want to convert to trains and use them all.
-* In all other cases, just practice any remaining skills you don't have practices, because you're going to lose these practices anyway.
+* If this is your 2nd or 3rd time around and the game is suggesting you use the "norestore" option, this means your current stats are more than your Superhero stats, in which case you want to convert practices to trains and use them all.
+* In all other cases, just practice any remaining skills you don't have practices, because you're going to lose these practices anyway. And putting them in stats would be a waste because your saved stats will be restored.
 
 ## Superhero Questions
-
 
 ### Supehero loud or quiet?
 
@@ -172,17 +175,17 @@ Always go loud. Why? For the 200 extra quest points:
 
 ### When should I sit at Superhero and powerup?
 
-This one is personal and depends on your goals. In general when power'ing up to want to be able to kill quickly and not have to quaff potions much. So in most cases doing a serious series of powering up should be done when you have completed your last remort for the tier you're on, so TxR7. This means you have all the spellups but it also means you have 8 dodge skills (Generic Dodge + 1 class specific dodge skill). These two combined means higher stats + less damage taken.
+This one is personal and depends on your goals. In general when power'ing up to want to be able to kill quickly and not have to quaff potions much. So in most cases doing a serious series of powering up should be done when you have completed your last remort for the tier you're on, so TxR7. This means you have all the spellups but it also means you have 8 dodge skills (Generic Dodge + 1 class specific dodge skill). These two combined means more damage from higher stats + less damage taken.
 
-To me, if I can't consistently get power ups every 120 seconds, 60 seconds when double is running it doesn't means I should not be pup'ing. This number varies on your own tolerance of course.
+To me, if I can't consistently get power ups every 100-120 seconds, 40-60 seconds when double is running it doesn't means I should not be pup'ing. This number varies on your own tolerance of course.
 
 Some powerup suggestions I've seen:
 
-* Powerup a few times (~100) per remort until tier 9
+* Powerup a few times (~50-100) per remort until tier 9 -- this means you have maybe 150 trains from leveling + 200 superhero loud + 250-500 trains from powers ups = 600-850 trains per remort * 7 * 9 = 53,500 trains by tier9 which is enough for max stats + 30k hp + a few instincts
 * Pick a few tiers to do a lot of pups at, maybe tier 3 and tier 6
-* Avoid powering up until tier 9, just use trains gained from the leveling process at superhero each time
+* Avoid powering up until tier 9, just use trains gained from the leveling process at superhero each time, same as first point, but you have about 22,050 trains which would not be enough to max stats and hp.
 
-Another factor is sitting at Superhero is that it's a good time to explore areas. This helps you fill out your map and maybe do goals `help goals` quickly. Many goals do not have level limits. In general, for newer players Level 201 is a hard place to sit and do quests. A lot of the areas can be challenging which means quest failures or lots of frustration. Campaigns can be taken every 2 hours, but again they send you to some challenging areas. If you want to sit an learn the SH areas, having all 7 classes is recommended.
+Another factor is sitting at Superhero is that it's a good time to explore areas. This helps you fill out your map and maybe do goals `help goals` quickly. Many goals do not have level limits. In general, for newer players Level 201 is a hard place to sit and do quests. A lot of the areas can be challenging which means quest failures or lots of frustration. Campaigns can be taken every 2 hours, but again they send you to some challenging areas. If you want to sit and learn the SH areas, having all 7 classes is recommended.
 
 ### Explanation of the Superhero norestore option
 
