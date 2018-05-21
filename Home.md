@@ -90,7 +90,7 @@ As to when to get into Mastery, you want to have your Aardwolf gear filled out a
 
 The 5% and 10% aren't unreasonable starting out and technically amount to leveling faster because you kill quicker. You get 1 free rebuild on Mastery over the lifetime of your character. After that re-mastery costs on `mastery check` apply.
 
-## Potential
+### Potential
 
 I don't see much talk on potential on q/a and haven't gotten any myself yet as of tier5 -- except those gained from daily blessing. This leads me to assume that potential is something to worry about almost last and certain not until you're tier9 perhaps and pup'ing perhaps. Potential doesn't help at all during the leveling process as far I can see.
 
