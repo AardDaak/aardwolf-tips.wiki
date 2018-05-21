@@ -164,7 +164,7 @@ An exception could be that if you NEVER plan to stay at Superhero, spending trai
 * Practice any dodge skills you have `skill dodge`, spellups `spells spellup` you plan to use, relevant primary class skills/spells `skills combat` `spells combat`, useful utility skills from non-primary class (heals, door, pet creation)
 * If this is the first time superhero'ing, you should probably convert all those practices to trains and use them on stats (usually primary stats).
 * If this is your 2nd or 3rd time around and the game is suggesting you use the "norestore" option, this means your current stats are more than your Superhero stats, in which case you want to convert practices to trains and use them all.
-* In all other cases, just practice any remaining skills you don't have practices, because you're going to lose these practices anyway. And putting them in stats would be a waste because your saved stats will be restored.
+* In all other cases, just practice any remaining skills you don't have practiced, because you're going to lose these practices anyway. And putting them in stats would be a waste because your saved stats (which are higher) will be restored.
 
 ## Superhero Questions
 
