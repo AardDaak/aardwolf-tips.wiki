@@ -122,7 +122,7 @@ In terms of speed, the most agreed upon way to obtain quest points is currently 
 
 You can get several types of trains through your character's lifetime, each one has different uses.
 
-* Normal trains: Gained whenever you level up from levels 2-200 or whenever you powerup while at Hero/Superhero. These may be used on raising stats or to purchase instincts.
+* Normal trains: Gained whenever you level up from levels 2-200 or whenever you powerup while at Hero/Superhero. Also gained as bonsues for completing quests/campaigns/global quests. These may be used on raising stats or to purchase instincts.
 * Practice Converted trains: Trains gained via the in-game command `train convert` / `train convertall`. These trains can only be used for stats, they may not be used for instincts. These trains are also lost when you Superhero.
 * Instinct-available trains: Trains gained since your last rebuild. Basically Normal trains minus Converted trains. These show on the `trains` command.
 * Instinct deposited train: If you purchase a donation and your level is under 200 you will get instinct deposit trains. Also you could use the command "instinct deposit X" to save trains at any time. To my knowledge, this command is no longer necessary because of the way Superhero stats are saved and restored.
