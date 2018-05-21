@@ -1,0 +1,164 @@
+# Tips for playing Aardwolf
+
+## Quest Points
+
+### Uses for quest points
+
+* Buying Aardwolf items from Questor `help newbie-aard`
+* Buying Mastery points `help mastery`
+* Buying Potential `help potential`
+* Buying wishes `help wishes`
+* Add a stat to an item (500 QP)
+* Lower the level of an item (500 QP)
+* Buying Epic gear/Trivia Points/Gold from other players
+
+### Wishes 
+
+Very contested topic. Everyone give their own answer here. One thing I can say is I would only consider a few wishes until after you've finished the level 1-200 stuff suggested in `help newbie-aard` weapons included.
+
+Some suggestions:
+
+* exprate -- Benefits you the sooner it's taken, +10% to all XP gained means ~18 levels per remort for free
+* spellup -- less time spelling up means more time killing
+* portal -- extra slot for stats and convenience
+* fasthunt -- useful for doing campaigns/gqs `help hunt trick` and quests faster
+* pockets -- useful when you start purchasing enchanted equipment sets and obtaining area portals
+* duration -- as you gain tiers you get access to a lot more spellups early so your mana can be drained spelling up this helps delay that
+* wishstat -- wouldn't take until later on when you plan to pup a lot or in later tiers
+
+Here is a popularity wish list taken in May 2018 via `gamestat 8` (Note: popularity doesn't indicate priority!):
+
+	Pockets		178	6.5%
+	Exprate		174	6.3%
+	Spellup		173	6.3%
+	Portal		173	6.3%
+	Statcost	143	5.2%
+	Duration	139	5.1%
+	Pockets2	139	5.1%
+	Novorpal	131	4.8%
+	Fasthunt	131	4.8%
+	Passdoor	127	4.6%
+	Weapons		120	4.4%
+	Noweb		99	3.6%
+	Noteleport	92	3.3%
+	Scholar		90	3.3%
+	Uncurse		83	3.0%
+	Showscry	82	3.0%
+	Bravery		79	2.9%
+	Nohunger	76	2.8%
+	Pockets3	73	2.7%
+	Nightvisio	72	2.6%
+	Nomarbu		66	2.4%
+	Identify	53	1.9%
+	Nodirt		52	1.9%
+	Spellup2	51	1.9%
+	Privacy		39	1.4%
+	Pockets4	32	1.2%
+	Gills		25	0.9%
+	Popularity	24	0.9%
+	Auctioneer	17	0.6%
+	Pockets5	10	0.4%
+	Pockets6	5	0.2%
+
+
+## Trains
+### Uses for trains
+
+* Training stats `help maxstats` `help sh-stats`
+* Instincts `help instincts`
+* Converting to practices `train convert` `train convertall`
+
+## Explanation of types of trains
+
+You can get several types of trains through your character's lifetime, each one has different uses.
+
+* Leveling trains: Gained whenever you leveling up from levels 2-200. These may be used on raising stats or to purchase instincts.
+* Powerup trains: Gained whenever you gain 1,000 experience while at Level 200 (Hero) or Level 201 (Superhero). These may be used on raising stats or to purchase instincts
+* Practice Converted trains: Trains gained via the in-game command "train convert|convertall". These trains can only be used for stats, they may not be used for instincts. These trains are also lost when you Superhero.
+* Instinct trains: Trains gained since your last rebuild. Basically a combination of Leveling trains and Powerup trains minus any unused Practice Converted trains
+* Instinct deposited train: If you purchase a donation and your level is under 200. Also you could use the command "instinct deposit X" to save these. This command is no longer necessary because of the way Superhero stats are saved and restored.
+* Rebuild trains, when you do a rebuild you are given any trains you used and any practices back with a "tax" unless you just reached Level 200 (Hero) in which case you get a free rebuild. These may not be used on instincts. They can only be used for starts.
+
+## Advice for using trains
+
+### Levels 1-200
+During the leveling process from 1-200, it is advised to train all stats until they cost you more than 1 to train. Training cost is shown on the "train" command (Your cost) column. From there you generally want to train your primary classes primary stats up to either 171 or 131. For example on a Warrior, you may want to do 171 str and 131 dex/luck. Special note: Getting your Combined Wisdom stat to 100 (by combined we mean character stat + equipment + spellups) to at least 100. At this break point you get at minimum 10 practices per level which can be converted into 1 extra train per level. Never spend trains during the leveling process on hp/mana/moves, these are all lost when you reach Superhero, unless it's your first time to level 201 -- in which case still don't do it (explained below in Superhero stats section)
+
+How much you train is up to you of course. Generally speaking the more you train your primary stats the quicker you will level. Higher primary stats means more damage, translating to faster kills in most cases. However, some people like to train stats very low during the leveling process to save them for using on their Superhero stats (explained below in Superhero stats section)
+
+For first characters going from 1-200 for the first time (referred to as T0R1 -- tier 0, remort 1) and sometimes T0R2 or even T0R3 there are some special circumstances to consider.
+
+### Superhero stats
+
+When you superhero which means you go from level 200 to level 201 via the "superhero" command your previous stats you had before at level 201 will be restored. If this is your first time reaching 201 then your current stats become you first saved superhero stats. This restoration can be canceled, but unless the game suggests you do it, it's no advisable to use. Also any unused trains (that are non-practice converted) will be restored from your last Superhero. You will also lose any unused practices.
+
+Once at superhero, the following order is what is typically advised:
+
+1. Max out your primary classes primary stats
+2. Max out luck
+3. Get 15k hitpoints
+4. Max our other stats with weight towards wisdom (better protection from sanc, more healing from pots, less damage from spells) and con (take less damage in combat)
+5. Get to 30k (this is the minimum recommended to join many of the epics)
+6. Time to start considering instincts
+
+Why not instincts sooner? There's two reason in my mind:
+
+* Gold: Instincts don't just cost trains, they cost gold and A LOT of it.
+* Powerup speed: Powering up is the quickest way to gain trains, you get 5 trains on average per 1000 exp. You can purchase a lot more points in stats than instincts and the "bang for your buck" is always stats, especially primary stats.
+
+An exception could be that if you NEVER plan to stay at Superhero, spending trains on instincts might make sense, but again you have the whole Gold cost consideration.
+
+### Using practices
+
+* Practice any dodge skills you have (skill dodge), spellups you plan to use, relevant primary class skills/spells, useful utility skills from non-primary class
+* If this is the first time superhero'ing, you should probably convert all those practices to trains and use them on stats (usually primary stats).
+* If this is your 2nd or 3rd time around and the game is suggesting you use the "norestore" option, this means your current stats are more than your Superhero stats, in which case you want to convert to trains and use them all.
+* In all other cases, just practice any remaining skills you don't have practices, because you're going to lose these practices anyway.
+
+### Explanation of the Superhero norestore option
+
+Ideally, you want to the game to only suggest that you use the norestore option when superhero'ing once or never. Never is better. This option is only suggested by the game if your current stats/spent trains at level 200 are higher than your saved stats/spent trains the previous time your were at Level 201.
+
+How am I able to get higher stats on my 2nd/3rd/4th/etc remorts? Let's say during your first 1-200 experience you did it very fast and didn't do many quests or campaigns. Also consider that maybe you didn't convert any practices to trains. And maybe you didn't know how to train stats or how high to go so you saved them. You ended up with 71 trained in every stat, so you have total stats points of 426 and as a human warrior would have cost you 343 trains.
+
+Then when you remorted for the first time you started spending trains and you started earning more bonus trains from quests and did a lot more campaigns and got trains there. Maybe you read this guide. So when you're at level 200 the second time, you now have 171 str, 131 dex/luck, 91 con/wis and 71 int. This gives you 595 total stats, which cost you 743 trains. Now if you were to Superhero it would restore the 71 in every stat, which means you just lost 400 trains (not the end of the world don't worry if this has happened). In this case the game should have suggested you use the "norestore" option when superhero'ing.
+
+## Supehero loud or quiet?
+
+Always go loud. Why? For the 200 extra quest points you get
+
+* You get 200 trains straight away (from the questor trains usually cost 32.5 QP's per train -- NEVER buy trains from questor, here they cost 1 QP per train)
+* You and the entire mud get 15 minutes of double experience. In those 15 minutes you may be able to earn an additional 50-150 trains. Maybe more if you're still being dragged or if you are in your higher tiers.
+
+## When should I sit at Superhero and powerup?
+
+This one is personal and depends on your goals. In general when power'ing up to want to be able to kill quickly and not have to quaff potions much. So in most cases doing a serious series of powering up should be done when you have completed your last remort for the tier you're on, so TxR7. This means you have all the spellups but it also means you have 8 dodge skills (Generic Dodge + 1 class specific dodge skill). These two combined means higher stats + less damage taken.
+
+To me, if I can't consistently get power ups every 120 seconds, 60 seconds when double is running it doesn't means I should not be pup'ing. This number varies on your own tolerance of course.
+
+Some powerup suggestions I've seen:
+
+* Powerup a few times (~100) per remort until tier 9
+* Avoid powering up until tier 9
+
+## Trivia Points
+
+### Uses for Trivia Points
+
+* Most uses are on: `help trivia points`
+* Can be used to buy epic gear from other players
+
+### Suggested first purchases
+
+* Aura of Trivia (6 TP) -- Has it's own wear slot, provides stats/hitroll/damroll
+* Sleeping Bag (15 TP) -- wearable sleeping bag that is automatically used
+* `tpenchant` Aura of Trivia 10 times (10 TP)
+* Trivia portal to Sendhia (15 TP) `help triviaportal` -- Sendhia portal puts you on Vidblain, so you don't have to runto Vidblain and do the whole coordinate thing for several areas
+
+I don't recommend Vaults or Manors to newer players. I don't feel the cost for either is worth the benefit. 
+
+Regarding the user of `tpenchant` on weapons. First and foremost if you're planning on tpenchanting a weapon do NOT toggle flags/resonate/illuminate/solidify until AFTER finishing using tpenchant. In terms of when to do this? Most common advice I've seen is to not bother with it outside tier purchased weapons and even then maybe not until 291 (116 TP per weapon). If it is done before that do it on weapons you know you'll be wielding in offhand at later levels.
+
+# Other resources
+
+* [Masaki Clan Character Guide](https://masakiclanblog.wordpress.com/character-guide/)
