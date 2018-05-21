@@ -110,6 +110,8 @@ I don't see much talk on potential on q/a and haven't gotten any myself yet as o
 
 In terms of speed, the most agreed upon way to obtain quest points is currently to complete as many campaigns as you can while leveling up. Particular through the early levels 1-125ish. Later areas can be frustrating to do campaigns in and slow the process down. At first campaigns will be slow, but as you map and explore the areas they become much quicker. Some people even like to turn off XP gain via `noexp` in order to make sure they get as many campaigns in as they can.
 
+Quest sitting at level 1 which was popular for a very long time has come out of favor. Although it is still done and still perfectly valid, especially if you are close having enough to purchase some level 1 aard items. But if your goal is to gather Quest Points fast, then campaign leveling is better. Another reason for it falling out of favor is because you are now limited to 3 Global Quest wins and 100 Global quest kills per level.
+
 ## Trains
 
 ### Uses for trains
