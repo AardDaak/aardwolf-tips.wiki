@@ -1,4 +1,4 @@
-# Tips for playing Aardwolf
+# Aardwolf Tips for Quest Points, Trains and Trivia Points
 
 ## Quest Points
 
