@@ -1,6 +1,8 @@
 - [Quest Points](https://github.com/AardDaak/aardwolf-tips/wiki#quest-points)
     - [Uses](https://github.com/AardDaak/aardwolf-tips/wiki#uses-for-quest-points)
     - [Wishes](https://github.com/AardDaak/aardwolf-tips/wiki#wishes)
+    - [Mastery](https://github.com/AardDaak/aardwolf-tips/wiki#mastery)
+    - [Aard Items](https://github.com/AardDaak/aardwolf-tips/wiki#aardwolf-gear)
 - [Trains](https://github.com/AardDaak/aardwolf-tips/wiki#trains)
     - [Uses](https://github.com/AardDaak/aardwolf-tips/wiki#uses-for-trains)
     - [Types](https://github.com/AardDaak/aardwolf-tips/wiki#explanation-of-types-of-trains)
