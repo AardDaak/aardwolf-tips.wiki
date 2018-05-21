@@ -22,9 +22,11 @@ Some suggestions:
 * spellup -- less time spelling up means more time killing
 * portal -- extra slot for stats and convenience
 * fasthunt -- useful for doing campaigns/gqs `help hunt trick` and quests faster
+* passdoor -- useful for low level campaigns before you have passdoor spell from either Thief (48) or Psi (50)
 * pockets -- useful when you start purchasing enchanted equipment sets and obtaining area portals
 * duration -- as you gain tiers you get access to a lot more spellups early so your mana can be drained spelling up this helps delay that
 * wishstat -- wouldn't take until later on when you plan to pup a lot or in later tiers
+* scholar -- many people say this is completely useless, but I disagree. For leveling process this increases your damage right away when you gain a skill -- how? Consider bash skills for warrior `allspells warrior bash`, when your remort you start using you skills/spells when you get them, so at level 39 you start using Trip, without scholar by the time you hit 50 and get Sap your trip probably isn't maxed yet because it needed to climb 15% instead of 5% with scholar. And if Trip is maxed at 100% if you start using Sap it'll probably be less damage. Scholar wish helps prevent that potential drop in damage.
 
 Here is a popularity wish list taken in May 2018 via `gamestat 8` (Note: popularity doesn't indicate priority!):
 
@@ -59,7 +61,6 @@ Here is a popularity wish list taken in May 2018 via `gamestat 8` (Note: popular
 	Auctioneer	17	0.6%
 	Pockets5	10	0.4%
 	Pockets6	5	0.2%
-
 
 ## Trains
 ### Uses for trains
