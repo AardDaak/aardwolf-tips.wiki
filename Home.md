@@ -117,7 +117,9 @@ An exception could be that if you NEVER plan to stay at Superhero, spending trai
 * If this is your 2nd or 3rd time around and the game is suggesting you use the "norestore" option, this means your current stats are more than your Superhero stats, in which case you want to convert to trains and use them all.
 * In all other cases, just practice any remaining skills you don't have practices, because you're going to lose these practices anyway.
 
-### Explaination of the Superhero norestore option
+## Superhero Questions
+
+### Explanation of the Superhero norestore option
 
 Ideally, you want to the game to only suggest that you use the norestore option when superhero'ing once or never. Never is better. This option is only suggested by the game if your current stats/spent trains at level 200 are higher than your saved stats/spent trains the previous time your were at Level 201.
 
