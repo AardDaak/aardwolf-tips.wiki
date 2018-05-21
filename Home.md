@@ -1,4 +1,4 @@
-# Aardwolf Tips for Quest Points, Trains and Trivia Points
+# Tips for QPs, Trains and TPs
 
 ## Quest Points
 
