@@ -68,7 +68,7 @@ Here is a popularity wish list taken in May 2018 via `gamestat 8` (Note: popular
 * Instincts `help instincts`
 * Converting to practices `train convert` `train convertall`
 
-## Explanation of types of trains
+### Explanation of types of trains
 
 You can get several types of trains through your character's lifetime, each one has different uses.
 
