@@ -12,6 +12,7 @@
 * Lower the level of an item (500 QP)
 * Buying Epic gear/Trivia Points/Gold from other players
 
+
 ### Wishes 
 
 Very contested topic. Everyone give their own answer here. One thing I can say is I would only consider a few wishes until after you've finished the level 1-200 stuff suggested in `help newbie-aard` weapons included.
@@ -61,6 +62,32 @@ Here is a popularity wish list taken in May 2018 via `gamestat 8` (Note: popular
 	Auctioneer	17	0.6%
 	Pockets5	10	0.4%
 	Pockets6	5	0.2%
+
+### Mastery
+
+From what I've seen discussed on q/a channel. You want to aim for 100 Mastery in the damage type of your primary attack skill that you use at Superhero. Suggestions for each class are listed below:
+
+* Mage: Sorcerer - Lightning (Spear of Odin), others Fire (Immolate)
+* Warrior: Bash (Hammering blow)
+* Thief: Spiral uses whatever damage type is on your weapon, so they can use any, I've seen Light suggested a lot
+* Ranger: Earth (Eruption) ?? Never been a pran
+* Psi: Mental (Desolation)
+* Paladin: Light (Heavenly Balance) or Shadow (Apocalypse) ?? Never been a ppal
+* Cleric: Sonic (Voice of God) ?? Never been a pcle
+
+You should also change most of your weapon's damage type to whatever you have mastery in, this costs 2 TP per weapon.
+
+As to when to get into Mastery, you want to have your Aardwolf gear filled out and probably several wishes first. According to `help mastery` you get following damage increases:
+
+* 5% for for 17 mastery (4,420 QP / 68Mill gold)
+* 10% for for 38 mastery (17,860 QP / 251.75Mill gold)
+* 20% for 104 mastery (117,520 QP / 1.546Bill gold)
+
+The 5% and 10% aren't unreasonable starting out and technically amount to leveling faster because you kill quicker.
+
+### Aardwolf gear
+
+There's several resources for suggested spending plans both from `help newbie-aard` and from various [[guides|other-resources]] on clan sites.
 
 ## Trains
 ### Uses for trains
