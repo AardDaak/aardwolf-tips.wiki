@@ -10,9 +10,8 @@ DISCLAIMER: First and foremost, this is your character, do whatever you want. Se
 * Buying Mastery points `help mastery`
 * Buying Potential `help potential`
 * Buying wishes `help wishes`
-* Add a stat to an item (500 QP)
-* Lower the level of an item (500 QP)
-* Buying Epic gear/Trivia Points/Gold from other players
+* Add a stat to an item (500 QP) -- better spent elsewhere
+* Lower the level of an item (500 QP) -- better spent elsewhere
 
 ### Aardwolf gear
 
