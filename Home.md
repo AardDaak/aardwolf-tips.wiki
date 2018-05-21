@@ -94,7 +94,7 @@ The 5% and 10% aren't unreasonable starting out and technically amount to leveli
 
 ### Potential
 
-I don't see much talk on potential on q/a and haven't gotten any myself yet as of tier5 -- except those gained from daily blessing. This leads me to assume that potential is something to worry about almost last and certain not until you're tier9 perhaps and pup'ing perhaps. Potential doesn't help at all during the leveling process as far I can see.
+I don't see much talk on potential on q/a and haven't gotten any myself yet as of tier5 -- except those gained from daily blessings. This leads me to assume that potential is something to worry about almost last and certainly not until you're tier9 and pup'ing perhaps. As far as I know, Potential doesn't help at all during the leveling process.
 
 ### Obtaining Quest Points
 
