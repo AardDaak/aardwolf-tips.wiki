@@ -3,4 +3,5 @@
 - [Trains](https://github.com/AardDaak/aardwolf-tips/wiki#trains)
     - [Superhero](https://github.com/AardDaak/aardwolf-tips/wiki#superhero-stats)
     - [Practices](https://github.com/AardDaak/aardwolf-tips/wiki#using-practices)
+- [SH Questions](https://github.com/AardDaak/aardwolf-tips/wiki#supehero-loud-or-quiet)
 - [Trivia Points](https://github.com/AardDaak/aardwolf-tips/wiki#trivia-points) 
