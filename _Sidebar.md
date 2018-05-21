@@ -3,6 +3,7 @@
     - [Aard Items](https://github.com/AardDaak/aardwolf-tips/wiki#aardwolf-gear)
     - [Wishes](https://github.com/AardDaak/aardwolf-tips/wiki#wishes)
     - [Mastery](https://github.com/AardDaak/aardwolf-tips/wiki#mastery)
+    = [Potential](https://github.com/AardDaak/aardwolf-tips/wiki#potential)
     - [Obtaining](https://github.com/AardDaak/aardwolf-tips/wiki#obtaining-quest-points)
 - [Trains](https://github.com/AardDaak/aardwolf-tips/wiki#trains)
     - [Uses](https://github.com/AardDaak/aardwolf-tips/wiki#uses-for-trains)
