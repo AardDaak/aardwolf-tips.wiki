@@ -116,7 +116,7 @@ In terms of speed, the most agreed upon way to obtain quest points is currently 
 
 * Training stats `help maxstats` `help sh-stats`
 * Instincts `help instincts`
-* Converting to practices `train convert` `train convertall`
+* Converting to practices `train practices` `train reconvertall`
 
 ### Explanation of types of trains
 
