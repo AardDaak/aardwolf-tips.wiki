@@ -214,7 +214,7 @@ Then when you remorted for the first time you started spending trains and you st
 
 I don't recommend Vaults or Manors to newer players. I don't feel the cost for either is worth the benefit. 
 
-Regarding the user of `tpenchant` on weapons. First and foremost if you're planning on tpenchanting a weapon do NOT toggle flags/resonate/illuminate/solidify until AFTER finishing using tpenchant. In terms of when to do this? Most common advice I've seen is to not bother with it outside tier purchased weapons and even then maybe not until 291 (116 TP per weapon). If it is done before that do it on weapons you know you'll be wielding in offhand at later levels.
+Regarding the use of `tpenchant` on weapons. First and foremost if you're planning on tpenchanting a weapon do NOT toggle flags/resonate/illuminate/solidify until AFTER finishing using tpenchant. In terms of when to do this? Most common advice I've seen is to not bother with it outside tier purchased weapons and even then maybe not until 291 (116 TP per weapon). If it is done before that do it on weapons you know you'll be wielding in offhand at later levels.
 
 ### Obtaining Trivia Points
 
