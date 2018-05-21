@@ -93,7 +93,7 @@ The 5% and 10% aren't unreasonable starting out and technically amount to leveli
 
 I don't see much talk on potential on q/a and haven't gotten any myself yet as of tier5 -- except those gained from daily blessings. This leads me to assume that potential is something to worry about almost last and certainly not until you're tier9 and pup'ing perhaps. As far as I know, Potential doesn't help at all during the leveling process.
 
-Potential helps enable certain builds/subclasses. One example Paladins, who need need a spread of all the stats. without Potential you would only be able to max 2-3 stats while keeping the others high.
+At end-game, Potential helps enable certain builds/subclasses. One example Paladins, who need need a spread of all the stats. without Potential you would only be able to max 2-3 stats while keeping the others high.
 
 ### Obtaining Quest Points
 
