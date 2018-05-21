@@ -148,22 +148,15 @@ An exception could be that if you NEVER plan to stay at Superhero, spending trai
 
 ## Superhero Questions
 
-### Explanation of the Superhero norestore option
 
-Ideally, you want to the game to only suggest that you use the norestore option when superhero'ing once or never. Never is better. This option is only suggested by the game if your current stats/spent trains at level 200 are higher than your saved stats/spent trains the previous time your were at Level 201.
-
-How am I able to get higher stats on my 2nd/3rd/4th/etc remorts? Let's say during your first 1-200 experience you did it very fast and didn't do many quests or campaigns. Also consider that maybe you didn't convert any practices to trains. And maybe you didn't know how to train stats or how high to go so you saved them. You ended up with 71 trained in every stat, so you have total stats points of 426 and as a human warrior would have cost you 343 trains.
-
-Then when you remorted for the first time you started spending trains and you started earning more bonus trains from quests and did a lot more campaigns and got trains there. Maybe you read this guide. So when you're at level 200 the second time, you now have 171 str, 131 dex/luck, 91 con/wis and 71 int. This gives you 595 total stats, which cost you 743 trains. Now if you were to Superhero it would restore the 71 in every stat, which means you just lost 400 trains (not the end of the world don't worry if this has happened). In this case the game should have suggested you use the "norestore" option when superhero'ing.
-
-## Supehero loud or quiet?
+### Supehero loud or quiet?
 
 Always go loud. Why? For the 200 extra quest points:
 
 * You get 200 trains straight away (from the questor trains usually cost 32.5 QP's per train -- NEVER buy trains from questor, here they cost 1 QP per train)
 * You and the entire mud get 15 minutes of double experience. In those 15 minutes you may be able to earn an additional 50-150 trains. Maybe more if you're still being dragged or if you are in your higher tiers.
 
-## When should I sit at Superhero and powerup?
+### When should I sit at Superhero and powerup?
 
 This one is personal and depends on your goals. In general when power'ing up to want to be able to kill quickly and not have to quaff potions much. So in most cases doing a serious series of powering up should be done when you have completed your last remort for the tier you're on, so TxR7. This means you have all the spellups but it also means you have 8 dodge skills (Generic Dodge + 1 class specific dodge skill). These two combined means higher stats + less damage taken.
 
@@ -176,6 +169,14 @@ Some powerup suggestions I've seen:
 * Avoid powering up until tier 9, just use trains gained from the leveling process at superhero each time
 
 Another factor is sitting at Superhero is that it's a good time to explore areas. This helps you fill out your map and maybe do goals `help goals` quickly. Many goals do not have level limits. In general, for newer players Level 201 is a hard place to sit and do quests. A lot of the areas can be challenging which means quest failures or lots of frustration. Campaigns can be taken every 2 hours, but again they send you to some challenging areas. If you want to sit an learn the SH areas, having all 7 classes is recommended.
+
+### Explanation of the Superhero norestore option
+
+Ideally, you want to the game to only suggest that you use the norestore option when superhero'ing once or never. Never is better. This option is only suggested by the game if your current stats/spent trains at level 200 are higher than your saved stats/spent trains the previous time your were at Level 201.
+
+How am I able to get higher stats on my 2nd/3rd/4th/etc remorts? Let's say during your first 1-200 experience you did it very fast and didn't do many quests or campaigns. Also consider that maybe you didn't convert any practices to trains. And maybe you didn't know how to train stats or how high to go so you saved them. You ended up with 71 trained in every stat, so you have total stats points of 426 and as a human warrior would have cost you 343 trains.
+
+Then when you remorted for the first time you started spending trains and you started earning more bonus trains from quests and did a lot more campaigns and got trains there. Maybe you read this guide. So when you're at level 200 the second time, you now have 171 str, 131 dex/luck, 91 con/wis and 71 int. This gives you 595 total stats, which cost you 743 trains. Now if you were to Superhero it would restore the 71 in every stat, which means you just lost 400 trains (not the end of the world don't worry if this has happened). In this case the game should have suggested you use the "norestore" option when superhero'ing.
 
 ## Trivia Points
 
