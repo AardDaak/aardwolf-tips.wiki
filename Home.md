@@ -90,6 +90,18 @@ The 5% and 10% aren't unreasonable starting out and technically amount to leveli
 
 There's several resources for suggested spending plans both from `help newbie-aard` and from various [guides](https://github.com/AardDaak/aardwolf-tips/wiki#other-resources) on clan sites.
 
+### Obtaining Quest Points
+
+* Quests -- available every 30 minutes, averages about 20 qp/quest at tier0
+* Campaigns -- available every level from 1-199 and then every 2 hours are 200/201, averages about 31-33 QP/per campaign
+* Global Quests -- Even if you can't win, you still get 3 QP per mob killed
+* Goals -- Some goals give QP, but very few, small amounts (10-20) and can not be repeated
+* Selling aard items on rauction or market
+* Selling aard items back to questor (not all items can be sold back)
+* Selling epic items to other players via QP transfer
+
+In terms of speed, the best way to obtain quest points is currently to complete as many campaigns as you can while leveling up. Particular through the early levels 1-125ish. Later areas can be frustrating to do campaigns in and slow the process down. At first campaigns will be slow, but as you map and explore the areas they become much quicker. Some people even link to turn of XP via `noexp` in order to make sure they get as many campaigns in as they can.
+
 ## Trains
 
 ### Uses for trains
