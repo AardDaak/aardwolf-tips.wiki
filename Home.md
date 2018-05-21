@@ -179,7 +179,7 @@ Always go loud. Why? For the 200 extra quest points:
 
 This one is personal and depends on your goals. In general when power'ing up to want to be able to kill quickly and not have to quaff potions much. So in most cases doing a serious series of powering up should be done when you have completed your last remort for the tier you're on, so TxR7. This means you have all the spellups but it also means you have 8 dodge skills (Generic Dodge + 1 class specific dodge skill). These two combined means more damage from higher stats + less damage taken.
 
-To me, if I can't consistently get power ups every 100-120 seconds, 40-60 seconds when double is running it doesn't means I should not be pup'ing. This number varies on your own tolerance of course.
+To me, if I can't consistently get power ups every 100-120 seconds, 40-60 seconds when double is running it means I should not be pup'ing. This number varies on your own tolerance of course.
 
 Some powerup suggestions I've seen:
 
