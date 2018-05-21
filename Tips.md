@@ -145,13 +145,14 @@ Some powerup suggestions I've seen:
 
 ### Uses for Trivia Points
 
-* Most uses are on: `help trivia points`
+* Most uses are on: `help trivia points` and `help tpspend`
+* Convert to trivia token (costs 100,000 Gold `runto ravi`, `tpspend token`) and sell to other players usually for 4.5Mill - 5 Mill gold
 * Can be used to buy epic gear from other players
 
 ### Suggested first purchases
 
 * Aura of Trivia (6 TP) -- Has it's own wear slot, provides stats/hitroll/damroll
-* Sleeping Bag (15 TP) -- wearable sleeping bag that is automatically used
+* Sleeping Bag (15 TP) -- wearable sleeping bag that is automatically used, highest regen rate of any furniture, auto used when you sleep
 * `tpenchant` Aura of Trivia 10 times (10 TP)
 * Trivia portal to Sendhia (15 TP) `help triviaportal` -- Sendhia portal puts you on Vidblain, so you don't have to runto Vidblain and do the whole coordinate thing for several areas
 
