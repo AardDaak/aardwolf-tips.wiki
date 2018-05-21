@@ -87,9 +87,10 @@ The 5% and 10% aren't unreasonable starting out and technically amount to leveli
 
 ### Aardwolf gear
 
-There's several resources for suggested spending plans both from `help newbie-aard` and from various [[guides|other-resources]] on clan sites.
+There's several resources for suggested spending plans both from `help newbie-aard` and from various [guides](https://github.com/AardDaak/aardwolf-tips/wiki#other-resources) on clan sites.
 
 ## Trains
+
 ### Uses for trains
 
 * Training stats `help maxstats` `help sh-stats`
