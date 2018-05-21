@@ -140,7 +140,10 @@ To me, if I can't consistently get power ups every 120 seconds, 60 seconds when 
 Some powerup suggestions I've seen:
 
 * Powerup a few times (~100) per remort until tier 9
-* Avoid powering up until tier 9
+* Pick a few tiers to do a lot of pups at, maybe tier 3 and tier 6
+* Avoid powering up until tier 9, just use trains gained from the leveling process at superhero each time
+
+Another factor is sitting at Superhero is that it's a good time to explore areas. This helps you fill out your map and maybe do goals `help goals` quickly. Many goals do not have level limits. In general, for newer players Level 201 is a hard place to sit and do quests. A lot of the areas can be challenging which means quest failures or lots of frustration. Campaigns can be taken every 2 hours, but again they send you to some challenging areas. If you want to sit an learn the SH areas, having all 7 classes is recommended.
 
 ## Trivia Points
 
