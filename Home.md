@@ -1,5 +1,7 @@
 # Tips for QPs, Trains and TPs
 
+DISCLAIMER: First and foremost, this is your character, do whatever you want. These are just suggestions and a compilation of conversions I've seen over the last several months on the q/a channel. If anyone has suggestions or any feedback please share.
+
 ## Quest Points
 
 ### Uses for quest points
