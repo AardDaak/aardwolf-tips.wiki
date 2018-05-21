@@ -16,7 +16,7 @@ DISCLAIMER: First and foremost, this is your character, do whatever you want. Se
 
 ### Aardwolf gear
 
-There's several resources for suggested spending plans both from `help newbie-aard` and from various [guides](https://github.com/AardDaak/aardwolf-tips/wiki#other-resources) on clan sites.
+There's already several resources for suggested spending plans both from `help newbie-aard` and from various [guides](https://github.com/AardDaak/aardwolf-tips/wiki#other-resources) on clan sites.
 
 ### Wishes 
 
