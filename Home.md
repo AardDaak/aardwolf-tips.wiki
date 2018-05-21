@@ -72,12 +72,13 @@ Here is a popularity wish list taken in May 2018 via `gamestat 8` (Note: popular
 
 You can get several types of trains through your character's lifetime, each one has different uses.
 
-* Leveling trains: Gained whenever you leveling up from levels 2-200. These may be used on raising stats or to purchase instincts.
-* Powerup trains: Gained whenever you gain 1,000 experience while at Level 200 (Hero) or Level 201 (Superhero). These may be used on raising stats or to purchase instincts
+* Normal trains: Gained whenever you level up from levels 2-200 or whenever you powerup while at Superhero. These may be used on raising stats or to purchase instincts.
 * Practice Converted trains: Trains gained via the in-game command "train convert|convertall". These trains can only be used for stats, they may not be used for instincts. These trains are also lost when you Superhero.
-* Instinct trains: Trains gained since your last rebuild. Basically a combination of Leveling trains and Powerup trains minus any unused Practice Converted trains
+* Instinct-available trains: Trains gained since your last rebuild. Basically a combination of Leveling trains and Powerup trains minus any unused Practice Converted trains
 * Instinct deposited train: If you purchase a donation and your level is under 200. Also you could use the command "instinct deposit X" to save these. This command is no longer necessary because of the way Superhero stats are saved and restored.
 * Rebuild trains, when you do a rebuild you are given any trains you used and any practices back with a "tax" unless you just reached Level 200 (Hero) in which case you get a free rebuild. These may not be used on instincts. They can only be used for starts.
+
+Use the `trains` command to get a report of your total trains and instinct-available trains.
 
 ## Advice for using trains
 
@@ -86,11 +87,11 @@ During the leveling process from 1-200, it is advised to train all stats until t
 
 How much you train is up to you of course. Generally speaking the more you train your primary stats the quicker you will level. Higher primary stats means more damage, translating to faster kills in most cases. However, some people like to train stats very low during the leveling process to save them for using on their Superhero stats (explained below in Superhero stats section)
 
-For first characters going from 1-200 for the first time (referred to as T0R1 -- tier 0, remort 1) and sometimes T0R2 or even T0R3 there are some special circumstances to consider.
+For first characters going from 1-200 for the first time (referred to as T0R1 -- tier 0, remort 1) and sometimes T0R2 or even T0R3 there are some special circumstances to consider. Generally speaking if you are T0R1, it's recommended to only practice crucial skills and use all practices to convert to trains and use all available trains on stats.
 
 ### Superhero stats
 
-When you superhero which means you go from level 200 to level 201 via the "superhero" command your previous stats you had before at level 201 will be restored. If this is your first time reaching 201 then your current stats become you first saved superhero stats. This restoration can be canceled, but unless the game suggests you do it, it's no advisable to use. Also any unused trains (that are non-practice converted) will be restored from your last Superhero. You will also lose any unused practices.
+When you superhero which means you go from level 200 to level 201 via the `superhero` command your previous stats you had before at level 201 will be restored. If this is your first time reaching 201 then your current stats become you first saved superhero stats. This restoration can be canceled, but unless the game suggests you do it, it's no advisable to use. Also any unused trains (that are non-practice converted) will be restored from your last Superhero and combined with your current intinct-available trains. You will also lose any unused practices.
 
 Once at superhero, the following order is what is typically advised:
 
