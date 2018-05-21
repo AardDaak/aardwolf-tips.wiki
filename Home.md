@@ -33,6 +33,15 @@ Some suggestions:
 * wishstat -- wouldn't take until later on when you plan to pup a lot or in later tiers
 * scholar -- many people say this is completely useless, but I disagree. For leveling process this increases your damage right away when you gain a skill -- how? Consider bash skills for warrior `allspells warrior bash`, when your remort you start using you skills/spells when you get them, so at level 39 you start using Trip, without scholar by the time you hit 50 and get Sap your trip probably isn't maxed yet because it needed to climb 15% instead of 5% with scholar. And if Trip is maxed at 100% if you start using Sap it'll probably be less damage. Scholar wish helps prevent that potential drop in damage because it closes the gap on maxing the skill/spell at 100%. If you plan to just sit at SH forever and never tier/redo, then ya scholar is useless for you.
 
+Don't ignore the Adjustment cost either. If you are buying a lot of wishes in one sequence or even over time, consider buying them starting for the lowest adjustment costs first. Say you plan to buy 10 wishes in your lifetime, Buy uncurse first means everytime you buy a wish after uncurse it'll cost you 500 extra, this means after buying your 10th wish uncurse really cost you 7000 initial price + 9 * 500 (4500) = 11,500. If you bought it last you'd have paid only 7000 for uncurse (of course you'd pay 500 per wish after).
+
+Consider this example, you have a massive amount of QP's and want to purchase, spellup, novorpal, weaponsmaster, passdor, wishstat, exprate, duration, pockets, portal, fasthunt, scholar.
+
+> All these combined have Base costs of 64,500 QPs.  
+> If you purchase them with lowest adjustment cost first you need an additional 10,700 QP's for adjustment costs.  
+> If you purchase them with the highest adjustment cost first you need an additional 14,000 QP's for adjustment costs.  
+> So planning ahead save you 3,300 QP's.
+
 Here is a popularity wish list taken in May 2018 via `gamestat 8` (Note: popularity doesn't indicate priority!):
 
 	Pockets		178	6.5%
