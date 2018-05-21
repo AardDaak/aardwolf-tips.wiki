@@ -13,8 +13,6 @@ DISCLAIMER: First and foremost, this is your character, do whatever you want. Se
 * Add a stat to an item (500 QP)
 * Lower the level of an item (500 QP)
 * Buying Epic gear/Trivia Points/Gold from other players
-* Turning in AardWords pieces `help aardwords`
-* Turning in poker pieces `help card games`
 
 ### Aardwolf gear
 
@@ -107,6 +105,8 @@ I don't see much talk on potential on q/a and haven't gotten any myself yet as o
 * Selling epic items to other players via QP transfer
 * From daily blessings
 * From donations to the game, 100 QP per $1.00 donated
+* Turning in AardWords pieces `help aardwords`
+* Turning in poker pieces `help card games`
 
 In terms of speed, the most agreed upon way to obtain quest points is currently to complete as many campaigns as you can while leveling up. Particular through the early levels 1-125ish. Later areas can be frustrating to do campaigns in and slow the process down. At first campaigns will be slow, but as you map and explore the areas they become much quicker. Some people even like to turn off XP gain via `noexp` in order to make sure they get as many campaigns in as they can.
 
