@@ -13,6 +13,8 @@ DISCLAIMER: First and foremost, this is your character, do whatever you want. Se
 * Add a stat to an item (500 QP)
 * Lower the level of an item (500 QP)
 * Buying Epic gear/Trivia Points/Gold from other players
+* Turning in AardWords pieces `help aardwords`
+* Turning in poker pieces `help card games`
 
 ### Aardwolf gear
 
@@ -224,6 +226,7 @@ Regarding the user of `tpenchant` on weapons. First and foremost if you're plann
 * Trivia games run infrequently by Imms and other players
 * From daily blessings via tokens and also via "Your next campaign will award a bonus Trivia Point"
 * From donations to the game, 1 TP per $1.00 donated
+* Some Aarchaeology items have TP rewards `help Aarchaeology`
 
 One good suggestion is even if you don't plan to do campaigns every level, to at least request a campaign, see if it has a Trivia Point as a reward. If it does do it, if it doesn't `cp quit` until next level.
 
