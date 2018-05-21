@@ -126,7 +126,7 @@ Then when you remorted for the first time you started spending trains and you st
 
 ## Supehero loud or quiet?
 
-Always go loud. Why? For the 200 extra quest points you get
+Always go loud. Why? For the 200 extra quest points:
 
 * You get 200 trains straight away (from the questor trains usually cost 32.5 QP's per train -- NEVER buy trains from questor, here they cost 1 QP per train)
 * You and the entire mud get 15 minutes of double experience. In those 15 minutes you may be able to earn an additional 50-150 trains. Maybe more if you're still being dragged or if you are in your higher tiers.
