@@ -19,7 +19,7 @@ There's already several resources for suggested spending plans both from `help n
 
 ### Wishes 
 
-Very contested topic. Everyone gives their own answers here with respect to priority wishes. One thing I can say is I would only consider a few wishes until after you've finished the level 1-200 stuff suggested in `help newbie-aard` weapons included. Someone once said in q/a -- "When I think to myself. UGH! <This> is so annoying." That's about the time I check to see if there is a wish for <This>.
+Very contested topic. Everyone gives their own answers here with respect to priority wishes. One thing I can say is I would only consider a few wishes until after you've finished the level 1-200 stuff suggested in `help newbie-aard` weapons included. Someone once said in q/a -- "When I think to myself. UGH! **This** is so annoying." That's about the time I check to see if there is a wish for **This**.
 
 Some suggestions:
 
