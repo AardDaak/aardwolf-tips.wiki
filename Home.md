@@ -1,6 +1,6 @@
 # Tips for QPs, Trains and TPs
 
-DISCLAIMER: First and foremost, this is your character, do whatever you want. These are just suggestions and a compilation of conversions I've seen over the last several months on the q/a channel. If anyone has suggestions or any feedback please share.
+DISCLAIMER: First and foremost, this is your character, do whatever you want. These are just suggestions and a compilation of conversations I've seen over the last several months on the q/a channel. If anyone has suggestions or any feedback please share.
 
 ## Quest Points
 
@@ -13,7 +13,6 @@ DISCLAIMER: First and foremost, this is your character, do whatever you want. Th
 * Add a stat to an item (500 QP)
 * Lower the level of an item (500 QP)
 * Buying Epic gear/Trivia Points/Gold from other players
-
 
 ### Wishes 
 
