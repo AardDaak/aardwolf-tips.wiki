@@ -230,7 +230,7 @@ Regarding the use of `tpenchant` on weapons. First and foremost if you're planni
 
 One good suggestion is even if you don't plan to do campaigns every level, to at least request a campaign, see if it has a Trivia Point as a reward. If it does do it, if it doesn't `cp quit` until next level.
 
-I cam to the conclusion on the percentages looking at my personal stats from T0R4 to T5R3. I have been given 36 Trivia points over 3514 quest completions. Earned 162 Trivia points over 1944 campaigns (that's 8% but I said 3-4% above because of daily blessing). Earned 26 Trivia points from 113,328 mob kills. Earned 61 Trivia Points from Global quests wins.
+For the percentages above: I used my personal stats from T0R4 to T5R3 (tracked via Bast's statmon plugin). I have been given 36 Trivia points over 3514 quest completions. Earned 162 Trivia points over 1944 campaigns (that's 8% but I said 3-4% above because of daily blessings). Earned 26 Trivia points from 113,328 mob kills. Earned 61 Trivia Points from Global quests wins (not sure how many wins I had prior to stat tracking).
 
 ## Other resources
 
